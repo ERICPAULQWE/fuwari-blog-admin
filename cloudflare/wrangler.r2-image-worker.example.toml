@@ -1,0 +1,14 @@
+name = "fuwari-r2-image-worker"
+main = "r2-image-worker.js"
+compatibility_date = "2026-06-28"
+
+[[r2_buckets]]
+binding = "IMAGE_BUCKET"
+bucket_name = "your-r2-bucket"
+
+[vars]
+PUBLIC_BASE_URL = "https://img.example.com"
+ARTICLE_KEY_PREFIX = "blog"
+
+# Set the upload token as a Worker secret:
+# pnpm dlx wrangler secret put UPLOAD_TOKEN

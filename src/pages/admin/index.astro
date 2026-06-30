@@ -1,0 +1,22 @@
+---
+import AdminApp from "@/components/admin/AdminApp.svelte";
+import "@/styles/main.css";
+import "@/styles/markdown.css";
+import "@/styles/markdown-extend.styl";
+import "@/styles/expressive-code.css";
+
+export const prerender = true;
+---
+
+<!doctype html>
+<html lang="zh-CN">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="robots" content="noindex,nofollow" />
+		<title>Mizuki 后台管理</title>
+	</head>
+	<body>
+		<AdminApp client:load />
+	</body>
+</html>

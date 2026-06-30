@@ -1,0 +1,10 @@
+{
+	"title": "Example Album",
+	"hidden": false,
+	"description": "A small placeholder album for demonstrating the gallery layout.",
+	"date": "2025-08-01",
+	"location": "Example Place",
+	"tags": ["Sample", "Gallery"],
+	"layout": "masonry",
+	"columns": 3
+}
